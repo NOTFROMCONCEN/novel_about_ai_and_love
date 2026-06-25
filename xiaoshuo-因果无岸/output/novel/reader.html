@@ -9,8 +9,8 @@
 
 :root {
   color-scheme: dark;
-  --font-size: 19px;
-  --reader-width: 760px;
+  --font-size: 20px;
+  --reader-width: 820px;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -19,6 +19,8 @@ body {
   min-height: 100vh;
   font-family: "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", system-ui, sans-serif;
   overflow-x: hidden;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
 }
 button, input {
   font: inherit;
@@ -27,15 +29,24 @@ button {
   border: 0;
   cursor: pointer;
 }
+button:disabled {
+  cursor: not-allowed;
+  opacity: .52;
+}
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
 .progress-line {
   position: fixed;
   top: 0;
   left: 0;
   width: 0;
-  height: 3px;
+  height: 4px;
   z-index: 40;
   background: var(--progress);
-  box-shadow: 0 0 18px var(--progress-glow);
+  box-shadow: 0 0 12px var(--progress-glow);
 }
 .app {
   min-height: 100vh;
@@ -46,15 +57,15 @@ button {
   position: sticky;
   top: 0;
   height: 100vh;
-  padding: 24px 18px;
+  padding: 22px 18px;
   overflow: hidden;
   border-right: 1px solid var(--line);
   background: var(--side-bg);
-  backdrop-filter: blur(16px);
+  backdrop-filter: blur(10px);
   z-index: 20;
 }
 .brand {
-  min-height: 168px;
+  min-height: 158px;
   padding: 18px;
   border: 1px solid var(--line);
   background: var(--brand-bg);
@@ -70,7 +81,7 @@ button {
   border-radius: 999px;
   background: var(--brand-mark);
   filter: blur(2px);
-  opacity: .72;
+  opacity: .45;
 }
 .kicker {
   margin: 0 0 16px;
@@ -84,7 +95,7 @@ button {
   z-index: 1;
   margin: 0;
   color: var(--title);
-  font-size: 34px;
+  font-size: 32px;
   line-height: 1.1;
   font-weight: 800;
 }
@@ -93,7 +104,7 @@ button {
   z-index: 1;
   margin: 14px 0 0;
   color: var(--soft);
-  line-height: 1.8;
+  line-height: 1.75;
   font-size: 14px;
 }
 .meta-strip {
@@ -123,6 +134,7 @@ button {
   color: var(--title);
   background: var(--input-bg);
   padding: 0 12px;
+  box-shadow: inset 0 0 0 1px transparent;
 }
 .chapter-list {
   height: calc(100vh - 366px);
@@ -150,13 +162,15 @@ body::-webkit-scrollbar-thumb {
   color: var(--soft);
   background: transparent;
   border-radius: 8px;
-  padding: 10px 8px;
+  padding: 11px 9px;
   margin: 2px 0;
+  border: 1px solid transparent;
 }
 .chapter-item:hover,
 .chapter-item.active {
   color: var(--title);
   background: var(--active-bg);
+  border-color: var(--active-line);
 }
 .chapter-no {
   color: var(--accent);
@@ -167,11 +181,12 @@ body::-webkit-scrollbar-thumb {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  font-size: 14px;
+  font-size: 14.5px;
+  line-height: 1.45;
 }
 .main {
   min-width: 0;
-  padding: 30px clamp(18px, 5vw, 64px) 80px;
+  padding: 34px clamp(18px, 5vw, 68px) 88px;
 }
 .topbar {
   position: sticky;
@@ -183,23 +198,25 @@ body::-webkit-scrollbar-thumb {
   align-items: center;
   margin: 0 auto 30px;
   max-width: calc(var(--reader-width) + 120px);
-  padding: 10px;
+  padding: 11px;
   border: 1px solid var(--line);
   border-radius: 8px;
   background: var(--topbar-bg);
-  backdrop-filter: blur(18px);
+  backdrop-filter: blur(12px);
+  box-shadow: var(--topbar-shadow);
 }
 .topbar button,
 .float-toggle {
   min-height: 38px;
-  padding: 0 13px;
+  padding: 0 14px;
   border-radius: 7px;
   color: var(--button-text);
   background: var(--button-bg);
   border: 1px solid var(--line);
 }
 .topbar button:hover,
-.float-toggle:hover {
+.float-toggle:hover,
+.chapter-nav button:hover {
   background: var(--button-hover);
 }
 .controls {
@@ -209,7 +226,7 @@ body::-webkit-scrollbar-thumb {
 }
 .current-mini {
   min-width: 0;
-  color: var(--soft);
+  color: var(--topbar-text);
   font-size: 13px;
   overflow: hidden;
   white-space: nowrap;
@@ -218,10 +235,15 @@ body::-webkit-scrollbar-thumb {
 .reader-shell {
   max-width: var(--reader-width);
   margin: 0 auto;
+  padding: clamp(24px, 4.5vw, 54px);
+  background: var(--reader-bg);
+  border: 1px solid var(--reader-line);
+  border-radius: 8px;
+  box-shadow: var(--reader-shadow);
 }
 .chapter-head {
-  margin-bottom: 28px;
-  padding-bottom: 22px;
+  margin-bottom: 30px;
+  padding-bottom: 24px;
   border-bottom: 1px solid var(--line);
 }
 .chapter-head .eyebrow {
@@ -232,8 +254,8 @@ body::-webkit-scrollbar-thumb {
 .chapter-head h2 {
   margin: 12px 0 10px;
   color: var(--title);
-  font-size: clamp(28px, 5vw, 46px);
-  line-height: 1.18;
+  font-size: clamp(28px, 5vw, 44px);
+  line-height: 1.24;
 }
 .chapter-head p {
   margin: 0;
@@ -242,10 +264,11 @@ body::-webkit-scrollbar-thumb {
 }
 .content {
   color: var(--text);
-  font-family: "Source Han Serif SC", "Noto Serif CJK SC", "SimSun", "Microsoft YaHei", serif;
+  font-family: "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", "Source Han Sans SC", sans-serif;
   font-size: var(--font-size);
-  line-height: 2.12;
-  letter-spacing: .02em;
+  font-weight: 400;
+  line-height: 2.08;
+  letter-spacing: .018em;
 }
 .content h1 {
   display: none;
@@ -257,12 +280,12 @@ body::-webkit-scrollbar-thumb {
   line-height: 1.5;
 }
 .content p {
-  margin: 1.15em 0;
+  margin: 1.1em 0;
   text-indent: 2em;
 }
 .content strong {
   color: var(--strong);
-  font-weight: 800;
+  font-weight: 700;
 }
 .content em {
   color: var(--accent);
@@ -278,24 +301,25 @@ body::-webkit-scrollbar-thumb {
 }
 .content blockquote {
   margin: 1.6em 0;
-  padding: .8em 1.2em;
+  padding: .9em 1.2em;
   border-left: 3px solid var(--accent);
   background: var(--quote-bg);
   color: var(--soft);
 }
 .chapter-nav {
   max-width: var(--reader-width);
-  margin: 42px auto 0;
+  margin: 28px auto 0;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 12px;
 }
 .chapter-nav button {
-  min-height: 48px;
+  min-height: 50px;
   border-radius: 8px;
   color: var(--button-text);
   background: var(--button-bg);
   border: 1px solid var(--line);
+  box-shadow: var(--button-shadow);
 }
 .empty {
   color: var(--muted);
@@ -321,7 +345,7 @@ body::-webkit-scrollbar-thumb {
     box-shadow: var(--panel-shadow);
   }
   body.menu-open .sidebar { transform: translateX(0); }
-  .main { padding: 18px 14px 74px; }
+  .main { padding: 16px 12px 74px; }
   .topbar {
     top: 8px;
     margin-bottom: 24px;
@@ -332,7 +356,11 @@ body::-webkit-scrollbar-thumb {
   .chapter-list { height: calc(100vh - 350px); }
   .content {
     font-size: calc(var(--font-size) - 1px);
-    line-height: 2.05;
+    line-height: 2;
+  }
+  .reader-shell {
+    padding: 22px 16px;
+    border-radius: 8px;
   }
 }
 @media (min-width: 901px) {
@@ -342,50 +370,64 @@ body::-webkit-scrollbar-thumb {
 
 :root {
   color-scheme: light;
-  --bg-main: #ede1cc;
-  --line: rgba(75, 45, 24, .18);
-  --side-bg: linear-gradient(180deg, rgba(55, 34, 21, .96), rgba(33, 22, 16, .98));
-  --brand-bg: linear-gradient(135deg, rgba(249, 233, 200, .96), rgba(202, 174, 126, .84));
-  --brand-mark: radial-gradient(circle, rgba(151, 35, 24, .28), rgba(151, 35, 24, .14) 43%, transparent 64%);
-  --pill-bg: rgba(245, 226, 190, .08);
-  --input-bg: rgba(245, 226, 190, .1);
-  --active-bg: linear-gradient(90deg, rgba(172, 115, 46, .24), rgba(172, 115, 46, .04));
-  --topbar-bg: rgba(248, 234, 205, .82);
-  --button-bg: rgba(94, 62, 34, .1);
-  --button-hover: rgba(132, 82, 38, .18);
-  --button-text: #3c2518;
-  --title: #2d1b12;
-  --text: #382419;
-  --soft: #d8c0a0;
-  --muted: #8d745a;
-  --accent: #9e2f24;
+  --bg-main: #f0e5cf;
+  --line: rgba(82, 54, 30, .22);
+  --active-line: rgba(126, 79, 38, .38);
+  --side-bg: linear-gradient(180deg, rgba(58, 38, 24, .98), rgba(35, 24, 18, .99));
+  --brand-bg: linear-gradient(135deg, rgba(248, 235, 207, .98), rgba(214, 190, 148, .9));
+  --brand-mark: radial-gradient(circle, rgba(143, 48, 35, .2), rgba(143, 48, 35, .09) 43%, transparent 64%);
+  --pill-bg: rgba(250, 231, 194, .1);
+  --input-bg: rgba(250, 231, 194, .13);
+  --active-bg: linear-gradient(90deg, rgba(173, 119, 58, .28), rgba(173, 119, 58, .06));
+  --topbar-bg: rgba(246, 235, 213, .9);
+  --topbar-text: #6f5539;
+  --topbar-shadow: 0 14px 42px rgba(86, 59, 33, .16);
+  --button-bg: rgba(92, 61, 34, .11);
+  --button-hover: rgba(125, 80, 38, .2);
+  --button-text: #332013;
+  --title: #26170f;
+  --text: #322116;
+  --soft: #e2cda9;
+  --muted: #7e674e;
+  --accent: #8d2f25;
   --strong: #1f130d;
-  --code: #7d281f;
-  --code-bg: rgba(142, 56, 36, .09);
-  --quote-bg: rgba(118, 74, 36, .08);
-  --progress: linear-gradient(90deg, #7d4b22, #a62e22);
-  --progress-glow: rgba(125, 75, 34, .45);
-  --scroll-thumb: rgba(83, 49, 24, .42);
-  --float-shadow: 0 18px 60px rgba(65, 40, 22, .24);
-  --panel-shadow: 30px 0 80px rgba(37, 22, 13, .42);
+  --code: #743025;
+  --code-bg: rgba(125, 66, 38, .1);
+  --quote-bg: rgba(118, 74, 36, .09);
+  --reader-bg: rgba(250, 240, 220, .94);
+  --reader-line: rgba(93, 61, 34, .18);
+  --reader-shadow: 0 24px 74px rgba(88, 61, 35, .18);
+  --button-shadow: 0 8px 22px rgba(88, 61, 35, .08);
+  --progress: linear-gradient(90deg, #7d4b22, #9b3328);
+  --progress-glow: rgba(125, 75, 34, .35);
+  --scroll-thumb: rgba(83, 49, 24, .38);
+  --focus: #8d2f25;
+  --float-shadow: 0 18px 60px rgba(65, 40, 22, .22);
+  --panel-shadow: 30px 0 80px rgba(37, 22, 13, .44);
 }
 body {
   background:
-    linear-gradient(90deg, rgba(67, 41, 22, .07) 1px, transparent 1px),
-    linear-gradient(rgba(67, 41, 22, .05) 1px, transparent 1px),
-    radial-gradient(circle at 76% 8%, rgba(125, 48, 27, .15), transparent 28%),
-    #ede1cc;
-  background-size: 34px 34px, 34px 34px, auto, auto;
+    linear-gradient(90deg, rgba(67, 41, 22, .045) 1px, transparent 1px),
+    linear-gradient(rgba(67, 41, 22, .035) 1px, transparent 1px),
+    radial-gradient(circle at 76% 8%, rgba(125, 48, 27, .1), transparent 28%),
+    #f0e5cf;
+  background-size: 38px 38px, 38px 38px, auto, auto;
 }
-.sidebar .kicker,
-.sidebar .chapter-name,
-.sidebar .subtitle {
+.sidebar .chapter-name {
   color: #d8c0a0;
 }
-.sidebar .brand h1,
 .sidebar .chapter-item.active .chapter-name,
 .sidebar .chapter-item:hover .chapter-name {
   color: #fff3dd;
+}
+.sidebar .brand .kicker {
+  color: #806245;
+}
+.sidebar .brand h1 {
+  color: #342114;
+}
+.sidebar .brand .subtitle {
+  color: #765b40;
 }
 .brand {
   border-radius: 2px;
@@ -409,11 +451,10 @@ body {
   font-size: 26px;
 }
 .reader-shell {
-  padding: clamp(20px, 4vw, 42px);
   background:
-    linear-gradient(90deg, rgba(91, 58, 30, .06) 1px, transparent 1px),
-    linear-gradient(180deg, rgba(255, 255, 255, .38), rgba(255, 251, 238, .2));
-  background-size: 28px 100%, auto;
+    linear-gradient(90deg, rgba(91, 58, 30, .045) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(255, 252, 242, .56), rgba(250, 240, 220, .22));
+  background-size: 30px 100%, auto;
   border-left: 1px solid rgba(79, 48, 24, .12);
   border-right: 1px solid rgba(79, 48, 24, .12);
 }

@@ -9,8 +9,8 @@
 
 :root {
   color-scheme: dark;
-  --font-size: 19px;
-  --reader-width: 760px;
+  --font-size: 20px;
+  --reader-width: 820px;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -19,6 +19,8 @@ body {
   min-height: 100vh;
   font-family: "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", system-ui, sans-serif;
   overflow-x: hidden;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
 }
 button, input {
   font: inherit;
@@ -27,15 +29,24 @@ button {
   border: 0;
   cursor: pointer;
 }
+button:disabled {
+  cursor: not-allowed;
+  opacity: .52;
+}
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
 .progress-line {
   position: fixed;
   top: 0;
   left: 0;
   width: 0;
-  height: 3px;
+  height: 4px;
   z-index: 40;
   background: var(--progress);
-  box-shadow: 0 0 18px var(--progress-glow);
+  box-shadow: 0 0 12px var(--progress-glow);
 }
 .app {
   min-height: 100vh;
@@ -46,15 +57,15 @@ button {
   position: sticky;
   top: 0;
   height: 100vh;
-  padding: 24px 18px;
+  padding: 22px 18px;
   overflow: hidden;
   border-right: 1px solid var(--line);
   background: var(--side-bg);
-  backdrop-filter: blur(16px);
+  backdrop-filter: blur(10px);
   z-index: 20;
 }
 .brand {
-  min-height: 168px;
+  min-height: 158px;
   padding: 18px;
   border: 1px solid var(--line);
   background: var(--brand-bg);
@@ -70,7 +81,7 @@ button {
   border-radius: 999px;
   background: var(--brand-mark);
   filter: blur(2px);
-  opacity: .72;
+  opacity: .45;
 }
 .kicker {
   margin: 0 0 16px;
@@ -84,7 +95,7 @@ button {
   z-index: 1;
   margin: 0;
   color: var(--title);
-  font-size: 34px;
+  font-size: 32px;
   line-height: 1.1;
   font-weight: 800;
 }
@@ -93,7 +104,7 @@ button {
   z-index: 1;
   margin: 14px 0 0;
   color: var(--soft);
-  line-height: 1.8;
+  line-height: 1.75;
   font-size: 14px;
 }
 .meta-strip {
@@ -123,6 +134,7 @@ button {
   color: var(--title);
   background: var(--input-bg);
   padding: 0 12px;
+  box-shadow: inset 0 0 0 1px transparent;
 }
 .chapter-list {
   height: calc(100vh - 366px);
@@ -150,13 +162,15 @@ body::-webkit-scrollbar-thumb {
   color: var(--soft);
   background: transparent;
   border-radius: 8px;
-  padding: 10px 8px;
+  padding: 11px 9px;
   margin: 2px 0;
+  border: 1px solid transparent;
 }
 .chapter-item:hover,
 .chapter-item.active {
   color: var(--title);
   background: var(--active-bg);
+  border-color: var(--active-line);
 }
 .chapter-no {
   color: var(--accent);
@@ -167,11 +181,12 @@ body::-webkit-scrollbar-thumb {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  font-size: 14px;
+  font-size: 14.5px;
+  line-height: 1.45;
 }
 .main {
   min-width: 0;
-  padding: 30px clamp(18px, 5vw, 64px) 80px;
+  padding: 34px clamp(18px, 5vw, 68px) 88px;
 }
 .topbar {
   position: sticky;
@@ -183,23 +198,25 @@ body::-webkit-scrollbar-thumb {
   align-items: center;
   margin: 0 auto 30px;
   max-width: calc(var(--reader-width) + 120px);
-  padding: 10px;
+  padding: 11px;
   border: 1px solid var(--line);
   border-radius: 8px;
   background: var(--topbar-bg);
-  backdrop-filter: blur(18px);
+  backdrop-filter: blur(12px);
+  box-shadow: var(--topbar-shadow);
 }
 .topbar button,
 .float-toggle {
   min-height: 38px;
-  padding: 0 13px;
+  padding: 0 14px;
   border-radius: 7px;
   color: var(--button-text);
   background: var(--button-bg);
   border: 1px solid var(--line);
 }
 .topbar button:hover,
-.float-toggle:hover {
+.float-toggle:hover,
+.chapter-nav button:hover {
   background: var(--button-hover);
 }
 .controls {
@@ -209,7 +226,7 @@ body::-webkit-scrollbar-thumb {
 }
 .current-mini {
   min-width: 0;
-  color: var(--soft);
+  color: var(--topbar-text);
   font-size: 13px;
   overflow: hidden;
   white-space: nowrap;
@@ -218,10 +235,15 @@ body::-webkit-scrollbar-thumb {
 .reader-shell {
   max-width: var(--reader-width);
   margin: 0 auto;
+  padding: clamp(24px, 4.5vw, 54px);
+  background: var(--reader-bg);
+  border: 1px solid var(--reader-line);
+  border-radius: 8px;
+  box-shadow: var(--reader-shadow);
 }
 .chapter-head {
-  margin-bottom: 28px;
-  padding-bottom: 22px;
+  margin-bottom: 30px;
+  padding-bottom: 24px;
   border-bottom: 1px solid var(--line);
 }
 .chapter-head .eyebrow {
@@ -232,8 +254,8 @@ body::-webkit-scrollbar-thumb {
 .chapter-head h2 {
   margin: 12px 0 10px;
   color: var(--title);
-  font-size: clamp(28px, 5vw, 46px);
-  line-height: 1.18;
+  font-size: clamp(28px, 5vw, 44px);
+  line-height: 1.24;
 }
 .chapter-head p {
   margin: 0;
@@ -242,10 +264,11 @@ body::-webkit-scrollbar-thumb {
 }
 .content {
   color: var(--text);
-  font-family: "Source Han Serif SC", "Noto Serif CJK SC", "SimSun", "Microsoft YaHei", serif;
+  font-family: "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", "Source Han Sans SC", sans-serif;
   font-size: var(--font-size);
-  line-height: 2.12;
-  letter-spacing: .02em;
+  font-weight: 400;
+  line-height: 2.08;
+  letter-spacing: .018em;
 }
 .content h1 {
   display: none;
@@ -257,12 +280,12 @@ body::-webkit-scrollbar-thumb {
   line-height: 1.5;
 }
 .content p {
-  margin: 1.15em 0;
+  margin: 1.1em 0;
   text-indent: 2em;
 }
 .content strong {
   color: var(--strong);
-  font-weight: 800;
+  font-weight: 700;
 }
 .content em {
   color: var(--accent);
@@ -278,24 +301,25 @@ body::-webkit-scrollbar-thumb {
 }
 .content blockquote {
   margin: 1.6em 0;
-  padding: .8em 1.2em;
+  padding: .9em 1.2em;
   border-left: 3px solid var(--accent);
   background: var(--quote-bg);
   color: var(--soft);
 }
 .chapter-nav {
   max-width: var(--reader-width);
-  margin: 42px auto 0;
+  margin: 28px auto 0;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 12px;
 }
 .chapter-nav button {
-  min-height: 48px;
+  min-height: 50px;
   border-radius: 8px;
   color: var(--button-text);
   background: var(--button-bg);
   border: 1px solid var(--line);
+  box-shadow: var(--button-shadow);
 }
 .empty {
   color: var(--muted);
@@ -321,7 +345,7 @@ body::-webkit-scrollbar-thumb {
     box-shadow: var(--panel-shadow);
   }
   body.menu-open .sidebar { transform: translateX(0); }
-  .main { padding: 18px 14px 74px; }
+  .main { padding: 16px 12px 74px; }
   .topbar {
     top: 8px;
     margin-bottom: 24px;
@@ -332,7 +356,11 @@ body::-webkit-scrollbar-thumb {
   .chapter-list { height: calc(100vh - 350px); }
   .content {
     font-size: calc(var(--font-size) - 1px);
-    line-height: 2.05;
+    line-height: 2;
+  }
+  .reader-shell {
+    padding: 22px 16px;
+    border-radius: 8px;
   }
 }
 @media (min-width: 901px) {
@@ -341,58 +369,66 @@ body::-webkit-scrollbar-thumb {
 
 
 :root {
-  --bg-main: #07111d;
-  --line: rgba(116, 205, 255, .18);
-  --side-bg: linear-gradient(180deg, rgba(5, 16, 30, .96), rgba(2, 8, 16, .98));
-  --brand-bg: linear-gradient(135deg, rgba(9, 32, 58, .94), rgba(8, 12, 24, .94));
-  --brand-mark: radial-gradient(circle, rgba(69, 194, 255, .72), rgba(51, 130, 255, .16) 48%, transparent 68%);
-  --pill-bg: rgba(30, 88, 134, .25);
-  --input-bg: rgba(3, 13, 25, .72);
-  --active-bg: linear-gradient(90deg, rgba(55, 178, 255, .18), transparent);
-  --topbar-bg: rgba(5, 16, 29, .72);
-  --button-bg: rgba(20, 58, 92, .74);
-  --button-hover: rgba(42, 126, 179, .78);
-  --button-text: #d9f4ff;
-  --title: #e8fbff;
-  --text: #cce6f5;
-  --soft: #9dc7dc;
-  --muted: #6e97ac;
-  --accent: #55d6ff;
+  --bg-main: #08161b;
+  --line: rgba(127, 205, 214, .22);
+  --active-line: rgba(142, 226, 232, .36);
+  --side-bg: linear-gradient(180deg, rgba(8, 25, 31, .98), rgba(4, 13, 18, .99));
+  --brand-bg: linear-gradient(135deg, rgba(13, 45, 53, .96), rgba(8, 20, 28, .96));
+  --brand-mark: radial-gradient(circle, rgba(104, 204, 214, .42), rgba(61, 145, 166, .12) 48%, transparent 68%);
+  --pill-bg: rgba(89, 155, 160, .16);
+  --input-bg: rgba(4, 16, 21, .82);
+  --active-bg: linear-gradient(90deg, rgba(98, 181, 190, .2), rgba(98, 181, 190, .04));
+  --topbar-bg: rgba(9, 27, 34, .86);
+  --topbar-text: #b8d4d1;
+  --topbar-shadow: 0 14px 42px rgba(0, 0, 0, .28);
+  --button-bg: rgba(28, 72, 80, .72);
+  --button-hover: rgba(45, 103, 112, .86);
+  --button-text: #e1f6f4;
+  --title: #f1fbf9;
+  --text: #d4e8e4;
+  --soft: #a9c7c5;
+  --muted: #83a5a5;
+  --accent: #8ee2e8;
   --strong: #ffffff;
-  --code: #9ff0ff;
-  --code-bg: rgba(85, 214, 255, .12);
-  --quote-bg: rgba(76, 174, 255, .1);
-  --progress: linear-gradient(90deg, #4bd4ff, #ffffff);
-  --progress-glow: rgba(71, 209, 255, .85);
-  --scroll-thumb: rgba(95, 199, 255, .5);
-  --float-shadow: 0 18px 60px rgba(32, 168, 255, .25);
-  --panel-shadow: 30px 0 80px rgba(0, 0, 0, .45);
+  --code: #b6f3ee;
+  --code-bg: rgba(142, 226, 232, .12);
+  --quote-bg: rgba(142, 226, 232, .09);
+  --reader-bg: rgba(8, 22, 28, .92);
+  --reader-line: rgba(142, 226, 232, .18);
+  --reader-shadow: 0 24px 80px rgba(0, 0, 0, .34);
+  --button-shadow: 0 8px 22px rgba(0, 0, 0, .16);
+  --progress: linear-gradient(90deg, #79d7da, #d6fffb);
+  --progress-glow: rgba(121, 215, 218, .6);
+  --scroll-thumb: rgba(142, 226, 232, .38);
+  --focus: #b6f3ee;
+  --float-shadow: 0 18px 60px rgba(42, 135, 144, .24);
+  --panel-shadow: 30px 0 80px rgba(0, 0, 0, .48);
 }
 body {
   background:
-    radial-gradient(circle at 70% 8%, rgba(47, 147, 255, .2), transparent 32%),
-    radial-gradient(circle at 20% 74%, rgba(23, 218, 255, .12), transparent 34%),
-    linear-gradient(180deg, #07111d 0%, #030711 100%);
+    radial-gradient(circle at 72% 6%, rgba(82, 177, 185, .16), transparent 31%),
+    radial-gradient(circle at 18% 78%, rgba(66, 142, 150, .1), transparent 34%),
+    linear-gradient(180deg, #08161b 0%, #061013 100%);
 }
 body::before {
   content: "";
   position: fixed;
   inset: 0;
   pointer-events: none;
-  opacity: .08;
-  background-image: linear-gradient(rgba(166, 229, 255, .9) 1px, transparent 1px);
-  background-size: 100% 4px;
+  opacity: .035;
+  background-image: linear-gradient(rgba(178, 242, 238, .65) 1px, transparent 1px);
+  background-size: 100% 6px;
   mix-blend-mode: screen;
 }
 .brand {
   border-radius: 8px;
-  box-shadow: inset 0 0 30px rgba(78, 202, 255, .08);
+  box-shadow: inset 0 0 24px rgba(142, 226, 232, .06);
 }
 .brand h1 {
-  text-shadow: 0 0 24px rgba(75, 212, 255, .32);
+  text-shadow: 0 0 18px rgba(142, 226, 232, .18);
 }
 .reader-shell {
-  text-shadow: 0 0 1px rgba(190, 240, 255, .2);
+  text-shadow: none;
 }
 
   </style>
