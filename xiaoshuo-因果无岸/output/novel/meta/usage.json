@@ -1,0 +1,81 @@
+{
+  "schema": 2,
+  "updated_at": "2026-06-25T00:39:28.465293536+08:00",
+  "overall": {
+    "input": 155996602,
+    "output": 2163993,
+    "cache_read": 121741248,
+    "cache_write": 0,
+    "cost_usd": 17.22218516560001,
+    "saved_usd": 52.519010614400166,
+    "cache_capable": true
+  },
+  "per_agent": {
+    "architect": {
+      "input": 5198188,
+      "output": 317368,
+      "cache_read": 3099648,
+      "cache_write": 0,
+      "cost_usd": 1.2001358856000002,
+      "saved_usd": 1.3371860544000012,
+      "cache_capable": true
+    },
+    "coordinator": {
+      "input": 29991436,
+      "output": 44285,
+      "cache_read": 20797632,
+      "cache_write": 0,
+      "cost_usd": 4.1127140116000005,
+      "saved_usd": 8.972088598400004,
+      "cache_capable": true
+    },
+    "editor": {
+      "input": 13336374,
+      "output": 145095,
+      "cache_read": 8880384,
+      "cache_write": 0,
+      "cost_usd": 2.0965623032000007,
+      "saved_usd": 3.8309930367999976,
+      "cache_capable": true
+    },
+    "writer": {
+      "input": 107470604,
+      "output": 1657245,
+      "cache_read": 88963584,
+      "cache_write": 0,
+      "cost_usd": 9.812772965200008,
+      "saved_usd": 38.378742924799916,
+      "cache_capable": true
+    }
+  },
+  "per_model": {
+    "deepseek/deepseek-v4-pro": {
+      "input": 7890075,
+      "output": 343278,
+      "cache_read": 6550912,
+      "cache_write": 0,
+      "cost_usd": 0.9049348209999999,
+      "saved_usd": 2.825899664,
+      "cache_capable": true
+    },
+    "deepseek/mimo-v2.5-pro": {
+      "input": 5579028,
+      "output": 134339,
+      "cache_read": 4434048,
+      "cache_write": 0,
+      "cost_usd": 0.6309038028000001,
+      "saved_usd": 1.912848307200001,
+      "cache_capable": true
+    },
+    "openai/mimo-v2.5-pro": {
+      "input": 142527499,
+      "output": 1686376,
+      "cache_read": 110756288,
+      "cache_write": 0,
+      "cost_usd": 15.686346541800008,
+      "saved_usd": 47.78026264320012,
+      "cache_capable": true
+    }
+  },
+  "missing_assistant_usage": 7
+}

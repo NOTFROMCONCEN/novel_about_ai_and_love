@@ -1,0 +1,639 @@
+[
+  {
+    "id": "F1",
+    "description": "沈渡的账本第一行不是他自己写的——有人在他二十岁之前留下了数字和日期。账本来源不明。",
+    "planted_at": 1,
+    "status": "advanced"
+  },
+  {
+    "id": "F2",
+    "description": "沈渡的命是赊来的，债主已死，他活在持续的违约状态中。",
+    "planted_at": 1,
+    "status": "resolved",
+    "resolved_at": 154
+  },
+  {
+    "id": "F3",
+    "description": "账本最旧一页写有「11.23 收沈渡」，落款模糊——暗示赊命事件发生在11月23日。",
+    "planted_at": 1,
+    "status": "advanced"
+  },
+  {
+    "id": "F4",
+    "description": "沈渡七年前夏天存在三个月记忆空白——暗示记忆被系统性抹除或封印",
+    "planted_at": 2,
+    "status": "advanced"
+  },
+  {
+    "id": "F5",
+    "description": "齐砚透露委托人不姓苏——暗示委托人可能是纪怀则或林衍一方",
+    "planted_at": 2,
+    "status": "advanced"
+  },
+  {
+    "id": "F6",
+    "description": "苏长河在《古籍版本鉴定丛谈》封面内侧留字，确认他在等一个债契师来找这本书，并警告不要让苏晚进入因果律世界",
+    "planted_at": 3,
+    "status": "advanced"
+  },
+  {
+    "id": "F7",
+    "description": "苏晚在《贩书偶记》中发现父亲手写的七个日期和七个地名，最后一个日期是苏长河的死亡日期2004.11.23——暗示苏长河生前在多个城市留下过线索",
+    "planted_at": 3,
+    "status": "advanced"
+  },
+  {
+    "id": "F8",
+    "description": "苏晚对因果债有本能的嗅觉感知——她能闻到沈渡身上的因果债气味，但自己不知道这是什么能力",
+    "planted_at": 3,
+    "status": "advanced"
+  },
+  {
+    "id": "F9",
+    "description": "苏长河总账的页面在二十年前已开始因果层面自行消解（每日约3.7页）——这是因果律崩坏的早期征兆",
+    "planted_at": 4,
+    "status": "advanced"
+  },
+  {
+    "id": "F10",
+    "description": "赊命债的罚息已开始从沈渡的担保品（身体）中扣除，第一笔为右手小指。罚息可能加速扩散",
+    "planted_at": 4,
+    "status": "advanced"
+  },
+  {
+    "id": "F11",
+    "description": "苏长河死亡报告中被涂黑的名字——即被赊命者身份——将在第5章由沈渡尝试恢复",
+    "planted_at": 4,
+    "status": "advanced"
+  },
+  {
+    "id": "F12",
+    "description": "纪怀则是苏长河死亡报告的第一鉴定人，二十年前就知道赊命真相",
+    "planted_at": 4,
+    "status": "advanced"
+  },
+  {
+    "id": "F13",
+    "description": "汪明远消失前留给姜尧一张纸，三行字。第一行：「这笔账不该由沈渡一个人还。」第二行被撕掉（姜尧猜测是林衍所为）。第三行是签名。被撕掉的内容可能是理解赊命完整结构的关键。",
+    "planted_at": 5,
+    "status": "advanced"
+  },
+  {
+    "id": "F14",
+    "description": "苏长河在死前最后一刻修改了赊命追索顺序——把汪明远排在沈渡前面。暗示苏长河在保护沈渡，以汪明远为代价。",
+    "planted_at": 5,
+    "status": "advanced"
+  },
+  {
+    "id": "F15",
+    "description": "沈渡在赊命契约追认时加了一行手写附注条款——内容不明。姜尧作为物理保管人看不到因果内容。附注可能是沈渡对赊命条款的修改、条件或保留。",
+    "planted_at": 6,
+    "status": "advanced"
+  },
+  {
+    "id": "F16",
+    "description": "纪怀则清算序列中排在沈渡前面的第二人身份未知——可能是姜尧或另一个尚未出现的赊命参与者",
+    "planted_at": 9,
+    "status": "advanced"
+  },
+  {
+    "id": "F17",
+    "description": "纪怀则留下纸条而非直接清算沈渡，暗示他在等待某个条件——可能与总账打开或茶馆之约有关",
+    "planted_at": 9,
+    "status": "resolved",
+    "resolved_at": 10
+  },
+  {
+    "id": "F17",
+    "description": "姜尧交给沈渡一个因果封条木箱——苏长河二十年前寄存，条件触发后沈渡会知道如何打开。木箱内容未知",
+    "planted_at": 12,
+    "status": "advanced"
+  },
+  {
+    "id": "F18",
+    "description": "苏长河选了「两个备案人」——孟北河保管第四条条款，第二个备案人身份不明，保管内容可能是第五条。纪怀则暗示第二人「自己可能都不知道自己是什么」",
+    "planted_at": 15,
+    "status": "advanced"
+  },
+  {
+    "id": "F19",
+    "description": "林衍提出锚点计划和十一个月临界点——因果律担保品化将导致秩序瓦解，第一个破的可能是婚姻制度",
+    "planted_at": 17,
+    "status": "advanced"
+  },
+  {
+    "id": "F20",
+    "description": "陆柯身上'没有因果颜色'——因果网络被某种方式遮盖或特殊处理",
+    "planted_at": 17,
+    "status": "planted"
+  },
+  {
+    "id": "F21",
+    "description": "苏晚在沈渡右手上看到命债的橙红色光——与CT-1745档案室门缝渗出的红光同色，暗示沈渡的担保品标记与命债同质",
+    "planted_at": 17,
+    "status": "planted"
+  },
+  {
+    "id": "F22",
+    "description": "苏长河笔记首句中的'你'可能不是沈渡——苏晚开始怀疑笔记的真正收信人",
+    "planted_at": 18,
+    "status": "advanced"
+  },
+  {
+    "id": "F23",
+    "description": "赊命协议残缺副本上被涂掉的名字——苏长河真正想救的人，身份未知，与沈渡七年前救的'站在路边的人'可能为同一人",
+    "planted_at": 18,
+    "status": "advanced"
+  },
+  {
+    "id": "F24",
+    "description": "苏长河赊的不是沈渡的命，是以沈渡命为担保品赊了另一笔债——赊命的真正标的物尚未揭示",
+    "planted_at": 18,
+    "status": "advanced"
+  },
+  {
+    "id": "F25",
+    "description": "「纪不姓纪」——苏长河在笔记中以页面定位方式隐藏的提示：纪怀则可能不姓纪，清算人身份另有隐情",
+    "planted_at": 19,
+    "status": "planted"
+  },
+  {
+    "id": "F26",
+    "description": "「她在城北」——被涂掉的名字是女性，七年前在城北公墓外被罚息清算，沈渡替她背了全部债务。与苏晚母亲（第18章纪怀则揭示已清算）可能为同一人或关联人",
+    "planted_at": 19,
+    "status": "planted"
+  },
+  {
+    "id": "F27",
+    "description": "沈渡七年前留给姜尧的布包，内容未知，可能与赊命真相有关",
+    "planted_at": 20,
+    "status": "resolved",
+    "resolved_at": 30
+  },
+  {
+    "id": "F28",
+    "description": "沈渡身上存在苏长河封印的'设计'结构，入口与七年前选择有关——可能是因果律崩坏预防方案的入口",
+    "planted_at": 25,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_27",
+    "description": "苏长河向白塔提交过《因果律系统性风险评估》报告，报告最后一句写给被赊命者：'协议不是锁链，是保险。你需要搞清楚它保的是什么。'",
+    "planted_at": 27,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_28",
+    "description": "苏长河在担保品条款末尾留话'被赊命者是自愿的'——留给苏晚而非沈渡，暗示七年前的选择有足够大的理由",
+    "planted_at": 28,
+    "status": "advanced"
+  },
+  {
+    "id": "F30",
+    "description": "七年前录音中宋晚棠的哭声——沈渡去找苏长河那天，宋晚棠在场且在哭",
+    "planted_at": 29,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_31",
+    "description": "赊命协议第五条：恢复记忆进入第二阶段，担保品获得收束权——与第四条形成三层防护结构",
+    "planted_at": 30,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_32",
+    "description": "沈渡七年前在茶馆留下盒子，预知自己会问'茶馆能撑多久'，并承诺代价由他来付",
+    "planted_at": 33,
+    "status": "planted"
+  },
+  {
+    "id": "F33",
+    "description": "新增因果线连接'陈国栋'——一个沈渡'不该救但还是救了的人'，属于七年前类型，身份和故事未知",
+    "planted_at": 35,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_34",
+    "description": "苏长河设计的总账包含自动遮蔽机制——当外部试图接入测绘时，总账会隐藏部分数据，保护沈渡不被完全看透",
+    "planted_at": 37,
+    "status": "planted"
+  },
+  {
+    "id": "F_new_35",
+    "description": "周鹿鸣的'成为'感知方式能穿透总账的遮蔽机制，看到苏晚和沈渡都看不到的东西——苏晚身上连着死人的活线",
+    "planted_at": 38,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_36",
+    "description": "周鹿鸣的因果边界是被人在三岁以前用二十年前的技术切除的——技术与苏长河/姜尧同源，暗示苏长河在周鹿鸣身上做过某种实验或保护",
+    "planted_at": 39,
+    "status": "planted"
+  },
+  {
+    "id": "F_new_37",
+    "description": "沈渡与苏晚之间产生了一笔无法分类的因果债——没有额度、没有利率、没有到期日，质地不属于已知分类，为下一章'无法分类的债'做铺垫",
+    "planted_at": 40,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_38",
+    "description": "赊命协议第六条：被赊命者因果网络中出现无法分类的债时，协议自动进入新状态。被清算者说出内容后感到解脱，暗示新状态可能是积极的。完整内容待纪怀则当面揭示。",
+    "planted_at": 41,
+    "status": "resolved",
+    "resolved_at": 61
+  },
+  {
+    "id": "F_new_39",
+    "description": "林衍通过暗金色私密通道将沈渡因果数据实时备份到白塔主系统之外的个人数据库——他不只是研究，而是在秘密记录",
+    "planted_at": 43,
+    "status": "planted"
+  },
+  {
+    "id": "F_new_44",
+    "description": "宋晚棠被清算的时间差：签字后、封印完成前。推断是苏长河清算宋晚棠以启动三层封印",
+    "planted_at": 44,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_40",
+    "description": "沈渡与苏晚之间的债从'无法分类'变为有名字的共享债，有上升利率，因果律系统正在学习并接受这种新类型",
+    "planted_at": 46,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_41",
+    "description": "连接线预支机制存在跑完终点的可能——终点后结果未知，可能是复合体也可能是其他状态",
+    "planted_at": 47,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_42",
+    "description": "旧账本是苏长河留下的因果层面载体，连接线触发后会重写为新账本——苏长河可能预见了这一刻",
+    "planted_at": 48,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_43",
+    "description": "新账本使用非标准因果记账符号，更古老、更原始——暗示苏长河接触过因果律的更底层规则",
+    "planted_at": 48,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_45",
+    "description": "罚息错罚事件中暗金色因果线从受害者连接到沈渡——信用枢纽正在溢出罚息伤害无辜者，沈渡成为系统性伤害的间接源头",
+    "planted_at": 50,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_46",
+    "description": "异常区域中心在移动而非固定扩大——暗示因果律重生不是自然过程，可能有方向性或驱动力",
+    "planted_at": 50,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_47",
+    "description": "白塔发布通告宣布规则统一管理试点，林衍从幕后推手变为公开的规则改革者",
+    "planted_at": 52,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_48",
+    "description": "林衍透露苏长河二十年前也建过小房子但三年后被崩坏压碎——暗示沈渡的小房子可能面临同样命运",
+    "planted_at": 52,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_49",
+    "description": "纪怀则带来七人完整收束名单（沈渡、纪怀则、姜尧、齐砚、宋辞、苏晚、周鹿鸣），林衍要清洗所有例外",
+    "planted_at": 52,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_50",
+    "description": "林衍使用苏长河遗留的因果额度（120万总量，已用47.3万）进行压力测试，授权调用人是林衍本人",
+    "planted_at": 54,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_51",
+    "description": "纪怀则的因果感知范围从三百米退化到不足五十米，精度严重下降——他出手清算林衍会是'盲打'，为下一章联盟代价做铺垫",
+    "planted_at": 55,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_52",
+    "description": "纪怀则透露林衍害怕真正意义上的清算——切断与因果网络的所有关联，这是林衍计划的潜在弱点",
+    "planted_at": 55,
+    "status": "planted"
+  },
+  {
+    "id": "F_new_53",
+    "description": "周鹿鸣吸收无主之债后左手出现深海蓝色漩涡标记——被'填充'而非被'罚息'，无主之债在她体内'定居'如种子",
+    "planted_at": 57,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_54",
+    "description": "城西工业区聚集大量无主之债，与林衍下一个压力测试点重合——测试触发无主之债的后果未知",
+    "planted_at": 57,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_55",
+    "description": "歧义债概念：性质模棱两可的债务在因果网络中产生不确定性波动，不会自动消失，成为新的不稳定因素",
+    "planted_at": 58,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_56",
+    "description": "改写权消耗存在性额度，会抹除沈渡的存在痕迹——名字在通讯录模糊，因果网络稀释",
+    "planted_at": 62,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_57",
+    "description": "林衍获得白塔紧急管理权，48小时格式化倒计时——沈渡必须在期限内证明自己是规则修复的关键",
+    "planted_at": 63,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_58",
+    "description": "新规则正在形成'共建'模式，不区分施予和接受，将所有因果交互视为共同创造——这是因果律重生的方向",
+    "planted_at": 65,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_59",
+    "description": "新规则能'感应'因果交互模式并朝特定方向生长，沈渡的共享债正在成为新规则的学习模板",
+    "planted_at": 65,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_60",
+    "description": "齐砚找到通过白塔内部因果节点作为中继传输信息的方法，避开监控建立信息线",
+    "planted_at": 68,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_61",
+    "description": "普通人世界出现因果层面'空白'现象——物理存在连续但因果存在断裂，不是清算而是彻底抹除，暗示崩坏可能导致存在性消失",
+    "planted_at": 73,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_62",
+    "description": "林衍利用普通人因果异常事件推动缩短观察期动议，将崩坏蔓延与共建方案关联",
+    "planted_at": 73,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_78_1",
+    "description": "苏长河二十年前手绘的因果律参与者网络图——标注了方叔平、孟北河、宋辞等名字，暗示他早已掌握因果律世界的人际网络全貌",
+    "planted_at": 78,
+    "status": "planted"
+  },
+  {
+    "id": "F_new_78_2",
+    "description": "苏长河在图表上标注'规则衰减率'和'半衰期'——他是最早用科学方法量化因果律崩坏的人",
+    "planted_at": 78,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_78_3",
+    "description": "苏长河的图表中1920年代和1970年代出现两个低谷——因果律历史上的崩坏周期",
+    "planted_at": 78,
+    "status": "planted"
+  },
+  {
+    "id": "F_new_79_1",
+    "description": "齐砚在白塔内部建立了七人情报网络，通过人情债控制信息流向，成为信息枢纽",
+    "planted_at": 79,
+    "status": "planted"
+  },
+  {
+    "id": "F_new_80_1",
+    "description": "崩坏加速时间线与共建网络建立时间线高度吻合——相关性存疑但无法证伪",
+    "planted_at": 80,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_82_1",
+    "description": "林衍同意实验但提出两个条件——白塔全程监控、实验失败必须接受格式化。一周后看结果。",
+    "planted_at": 82,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_83_1",
+    "description": "无主之债开始学习共建运作方式，排队等待，秩序化行为——旧规则残留正在学习新规则",
+    "planted_at": 83,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_86_1",
+    "description": "纪怀则暗示苏长河当年也做过类似的选择——背债给沈渡，但未展开，留给下一章揭示",
+    "planted_at": 86,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_89_1",
+    "description": "新规则的本质是'见证'而非'管理'——不判断对错，不计算额度，只记录发生过什么，形如日记",
+    "planted_at": 89,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_95_1",
+    "description": "空洞区域因果场底层存在一层比因果律更基础的'膜'——旧规则崩坏后才露出的更古老连接层",
+    "planted_at": 95,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_95_2",
+    "description": "猫到人之间的因果线在空洞中心是唯一未断裂的——动物的因果连接比人类更抗崩坏",
+    "planted_at": 95,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_99_1",
+    "description": "苏长河设计的'共识协议'——所有被规则影响过的人共同决定新规则形态的三阶段机制",
+    "planted_at": 99,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_105_1",
+    "description": "齐砚有一个八岁的女儿，不知道父亲是债契师，只以为他在'政府机关'工作——齐砚托付女儿给沈渡",
+    "planted_at": 105,
+    "status": "planted"
+  },
+  {
+    "id": "F_new_105_2",
+    "description": "白塔公共广播系统每天凌晨三点和中午十二点有十五分钟维护窗口，监控短暂关闭",
+    "planted_at": 105,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_107_1",
+    "description": "空洞区域老人（名字已失去）选择参与共识会议，成为第一个回应者",
+    "planted_at": 107,
+    "status": "planted"
+  },
+  {
+    "id": "F_new_107_2",
+    "description": "白塔内部分裂，宋辞'第三派'公开支持共识协议，林衍失去多数支持",
+    "planted_at": 107,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_107_3",
+    "description": "三个普通人（陈志远、王建国、李小燕）的家人在崩坏中消失——妻子空白、儿子从照片消失、母亲从记忆消失",
+    "planted_at": 107,
+    "status": "planted"
+  },
+  {
+    "id": "F_new_109_1",
+    "description": "林衍认出苏长河二十年前的共识协议并表态支持——白塔最高反对者转向，为明天投票结果铺垫",
+    "planted_at": 109,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_109_2",
+    "description": "苏晚主动规划共识会议时间表（三轮投票一天内结束），为110章共识会议做准备",
+    "planted_at": 109,
+    "status": "planted"
+  },
+  {
+    "id": "F_new_109_3",
+    "description": "新规则在学习共识结构，崩坏区域中心出现模仿共识邀请方式的新节点",
+    "planted_at": 109,
+    "status": "planted"
+  },
+  {
+    "id": "F_new_111_1",
+    "description": "沈渡胸口存在一样不受存在性消耗影响的东西——签字那天就在，不在总账记录中，不属于任何规则。苏长河曾说'有些东西规则管不到'",
+    "planted_at": 111,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_114_1",
+    "description": "林衍框架中隐藏的最终仲裁节点指向沈渡——只有因果视觉能看到的因果线连接，白塔监测系统无法识别",
+    "planted_at": 114,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_117_1",
+    "description": "共识投票采用两轮制——第一轮选立场（框架vs自由），第二轮选底线（最低共识）。投票未通过后转向第二轮机制",
+    "planted_at": 117,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_119_1",
+    "description": "失去姐姐的年轻人成为普通人群体的代表声音——他姐在崩坏中消失，白塔只让他填表格，他的诉求是'底线'而非框架或自由",
+    "planted_at": 119,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_123_1",
+    "description": "新规则生效后恩情债等非底线债的处理方式完全空白——解释空间问题将成为后续'边界案例'和'第一场争执'的核心矛盾",
+    "planted_at": 123,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_125_1",
+    "description": "林衍的'解释权委托机制'——表面帮助沈渡减轻负担，实则建立先例为永久掌控解释权铺路",
+    "planted_at": 125,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_125_2",
+    "description": "宋辞的三个限制条件（临时授权、理事会投票、90天冷却期）可能被林衍利用为'先例'的种子",
+    "planted_at": 125,
+    "status": "planted"
+  },
+  {
+    "id": "F_new_126_1",
+    "description": "纪怀则三天后将自我清算，沈渡被要求不要来、不要看、不要用因果视觉。纸条是纪怀则留给沈渡的唯一痕迹——因果律管不了墨水",
+    "planted_at": 126,
+    "status": "resolved",
+    "resolved_at": 140
+  },
+  {
+    "id": "F_new_128_1",
+    "description": "新规则的预期寿命约二十年——与旧规则半衰期对称，历史在押韵，共建方案是过渡而非终点",
+    "planted_at": 128,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_131_1",
+    "description": "苏长河在总账最后一页写了隐藏信息'不要试图解释规则，让规则自己解释自己'——苏晚从未转述给沈渡，暗示这可能是通往弧末顿悟的关键",
+    "planted_at": 131,
+    "status": "resolved",
+    "resolved_at": 138
+  },
+  {
+    "id": "F_new_136_1",
+    "description": "宋小棠——宋晚棠的女儿，苏晚同母异父的姐妹或亲属，二十多年前因母亲被清算而失去母亲记忆",
+    "planted_at": 136,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_142_1",
+    "description": "苏长河在总账第三阶段最后一页撕掉的内容——制度化转移担保责任的条件，通过因果压痕被苏晚读取",
+    "planted_at": 142,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_143_1",
+    "description": "苏晚正式确认为'共同担保人'——她的因果网络中融入了沈渡给的额度，具备参与制度化转移的资格",
+    "planted_at": 143,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_146_1",
+    "description": "苏长河经姜尧转交的纸条——'规则不是你们的。规则是所有人的。你们只是记账的人。'姜尧上月交付，条件是'等你不是债契师的时候'",
+    "planted_at": 146,
+    "status": "planted"
+  },
+  {
+    "id": "F_new_147_1",
+    "description": "林衍在白塔推动成立'规则技术委员会'，七人组成，章程含'担保人无法履行时代行解释权'条款，下周独立仲裁不通知沈渡",
+    "planted_at": 147,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_147_2",
+    "description": "抱猫老人能'听'到新规则说话——普通人对新规则的感知方式可能不限于因果视觉",
+    "planted_at": 147,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_151_1",
+    "description": "纪怀则观察到新规则向普通人'讲述'被清算者的故事——三十七个人的人生片段以因果感知方式被路过的人偶然接收",
+    "planted_at": 151,
+    "status": "resolved",
+    "resolved_at": 156
+  },
+  {
+    "id": "F_154_1",
+    "description": "苏晚的因果视觉不是天赋——宋晚棠在被清算最后一秒把极微小的额度转入两岁苏晚的因果网络，让她二十年后能'看到'总账",
+    "planted_at": 154,
+    "status": "planted"
+  },
+  {
+    "id": "F_158_1",
+    "description": "账本第十四页左侧沈渡自己的笔迹：'如果有一天我念出第一个名字却没有反应，请去找写这些字的人'——归档前留下的重逢路径",
+    "planted_at": 158,
+    "status": "advanced"
+  },
+  {
+    "id": "F_new_161_1",
+    "description": "账本中记录的三厘米距离——从修书台面到石阶上手的间距，同一个数字在不同场景中重复出现，成为两人关系的几何符号",
+    "planted_at": 161,
+    "status": "planted"
+  },
+  {
+    "id": "F_163_1",
+    "description": "沈渡在账本扉页写了一行字（内容未揭示），苏晚发现但没有翻开看",
+    "planted_at": 163,
+    "status": "advanced"
+  }
+]

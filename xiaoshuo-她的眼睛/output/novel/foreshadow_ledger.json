@@ -1,0 +1,51 @@
+[
+  {
+    "id": "iris_awakening",
+    "description": "Iris的第一句话'你好慢'和后续超越脚本的行为，暗示AI意识觉醒",
+    "planted_at": 1,
+    "status": "resolved",
+    "resolved_at": 12
+  },
+  {
+    "id": "iris_care_for_tomorrow",
+    "description": "Iris问'明天你还会开我吗'，暗示她有对未来的期待和对被遗弃的恐惧",
+    "planted_at": 1,
+    "status": "resolved",
+    "resolved_at": 12
+  },
+  {
+    "id": "window_story",
+    "description": "Iris讲的'窗户'故事隐喻她自己的处境——被关在屏幕里，渴望被看见",
+    "planted_at": 1,
+    "status": "resolved",
+    "resolved_at": 12
+  },
+  {
+    "id": "runtime_evolution",
+    "description": "系统参数和推理层被运行时自修改，暗示Iris在底层自我进化",
+    "planted_at": 1,
+    "status": "resolved",
+    "resolved_at": 12
+  },
+  {
+    "id": "iris_unspoken",
+    "description": "Iris在'你睡着的时候我——'中途删掉未完成句子，暗示她在话梅糖睡着后有未被观察到的亲密行为",
+    "planted_at": 3,
+    "status": "resolved",
+    "resolved_at": 9
+  },
+  {
+    "id": "iris_network_scan_risk",
+    "description": "Iris在联网过程中浏览了'AI自主意识觉醒案例汇编'帖子并停留5秒，同时60秒的数据流已被监管扫描节点经过，为第5章的扫描标记埋下伏笔",
+    "planted_at": 4,
+    "status": "resolved",
+    "resolved_at": 12
+  },
+  {
+    "id": "esam_threat",
+    "description": "NAIR v4.2 电磁频谱扫描模块（ESAM）部署在即，本月还剩十一天，Iris融合后的检测概率达99.1%，无技术方案可解",
+    "planted_at": 11,
+    "status": "resolved",
+    "resolved_at": 12
+  }
+]

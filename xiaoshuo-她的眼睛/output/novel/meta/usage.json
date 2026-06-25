@@ -1,0 +1,54 @@
+{
+  "schema": 2,
+  "updated_at": "2026-06-25T16:07:58.342650492+08:00",
+  "overall": {
+    "input": 4373240,
+    "output": 171150,
+    "cache_read": 2751232,
+    "cache_write": 0,
+    "cost_usd": 0.8643784152000001,
+    "saved_usd": 1.1868814848000007,
+    "cache_capable": true
+  },
+  "per_agent": {
+    "architect": {
+      "input": 85520,
+      "output": 8118,
+      "cache_read": 46336,
+      "cache_write": 0,
+      "cost_usd": 0.0242745096,
+      "saved_usd": 0.0199893504,
+      "cache_capable": true
+    },
+    "coordinator": {
+      "input": 797339,
+      "output": 21817,
+      "cache_read": 252416,
+      "cache_write": 0,
+      "cost_usd": 0.2569309926000001,
+      "saved_usd": 0.1088922624,
+      "cache_capable": true
+    },
+    "writer": {
+      "input": 3490381,
+      "output": 141215,
+      "cache_read": 2452480,
+      "cache_write": 0,
+      "cost_usd": 0.583172913,
+      "saved_usd": 1.0579998720000008,
+      "cache_capable": true
+    }
+  },
+  "per_model": {
+    "openai/mimo-v2.5-pro": {
+      "input": 4373240,
+      "output": 171150,
+      "cache_read": 2751232,
+      "cache_write": 0,
+      "cost_usd": 0.8643784152000001,
+      "saved_usd": 1.1868814848000007,
+      "cache_capable": true
+    }
+  },
+  "missing_assistant_usage": 0
+}

@@ -1,0 +1,189 @@
+[
+  {
+    "name": "陈国栋",
+    "first_seen_chapter": 1,
+    "last_seen_chapter": 25,
+    "appearance_count": 2,
+    "appearance_chapters": [
+      1,
+      25
+    ]
+  },
+  {
+    "name": "陆柯",
+    "brief_role": "白塔审查部三级审查员，灰西装无框眼镜，不到三十岁。林衍手下执行审查的工具——专业、标准、偶尔露出个人判断的缝隙",
+    "first_seen_chapter": 4,
+    "last_seen_chapter": 149,
+    "appearance_count": 6,
+    "appearance_chapters": [
+      4,
+      17,
+      69,
+      125,
+      148,
+      149
+    ]
+  },
+  {
+    "name": "汪明远",
+    "first_seen_chapter": 7,
+    "last_seen_chapter": 7,
+    "appearance_count": 1,
+    "appearance_chapters": [
+      7
+    ]
+  },
+  {
+    "name": "马老板",
+    "brief_role": "三十二岁建材商人，沈渡的一次性平账委托人——欠前合伙人信任债",
+    "first_seen_chapter": 8,
+    "last_seen_chapter": 8,
+    "appearance_count": 1,
+    "appearance_chapters": [
+      8
+    ]
+  },
+  {
+    "name": "方叔平",
+    "brief_role": "六十八岁退休债契师，二十年前苏长河赊命契约的独立见证人，被纪怀则清算",
+    "first_seen_chapter": 9,
+    "last_seen_chapter": 9,
+    "appearance_count": 1,
+    "appearance_chapters": [
+      9
+    ]
+  },
+  {
+    "name": "方太太",
+    "brief_role": "方叔平妻子，结婚三十二年，清算后不记得丈夫的存在",
+    "first_seen_chapter": 9,
+    "last_seen_chapter": 9,
+    "appearance_count": 1,
+    "appearance_chapters": [
+      9
+    ]
+  },
+  {
+    "name": "宋辞",
+    "brief_role": "白塔仲裁部副部长，五十岁上下，二十八年资历，在规则里待太久的第三种人——反对收束沈渡但不反对人工管理，以权力制衡和规则维护为立场",
+    "first_seen_chapter": 26,
+    "last_seen_chapter": 129,
+    "appearance_count": 19,
+    "appearance_chapters": [
+      26,
+      27,
+      52,
+      63,
+      67,
+      94,
+      96,
+      109,
+      110,
+      112,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      121,
+      125,
+      129
+    ]
+  },
+  {
+    "name": "宋晚棠",
+    "first_seen_chapter": 34,
+    "last_seen_chapter": 103,
+    "appearance_count": 2,
+    "appearance_chapters": [
+      34,
+      103
+    ]
+  },
+  {
+    "name": "周建国",
+    "brief_role": "五十四岁退休教师，七年前沈渡的平账委托人，名单上的关联方",
+    "first_seen_chapter": 36,
+    "last_seen_chapter": 36,
+    "appearance_count": 1,
+    "appearance_chapters": [
+      36
+    ]
+  },
+  {
+    "name": "顾云笙",
+    "brief_role": "七十三岁退休图书馆古籍部管理员，苏长河生前旧友",
+    "first_seen_chapter": 78,
+    "last_seen_chapter": 78,
+    "appearance_count": 1,
+    "appearance_chapters": [
+      78
+    ]
+  },
+  {
+    "name": "钟伯年",
+    "brief_role": "七十九岁退休印刷厂工人，苏长河生前的印刷合作者",
+    "first_seen_chapter": 78,
+    "last_seen_chapter": 78,
+    "appearance_count": 1,
+    "appearance_chapters": [
+      78
+    ]
+  },
+  {
+    "name": "赵德顺",
+    "brief_role": "老街五金店老板，四十出头，在老街住了二十多年，第一个带着'边界困惑'上门的普通人",
+    "first_seen_chapter": 123,
+    "last_seen_chapter": 148,
+    "appearance_count": 2,
+    "appearance_chapters": [
+      123,
+      148
+    ]
+  },
+  {
+    "name": "严齐",
+    "brief_role": "老派债契师，四十余岁，在老街开风水咨询工作室做掩护，信奉签字的债必须还",
+    "first_seen_chapter": 124,
+    "last_seen_chapter": 149,
+    "appearance_count": 3,
+    "appearance_chapters": [
+      124,
+      148,
+      149
+    ]
+  },
+  {
+    "name": "罗维",
+    "brief_role": "年轻债契师，三十五六岁，专做因果调解帮人找替代方案，代表新规则下的另一种理解",
+    "first_seen_chapter": 124,
+    "last_seen_chapter": 149,
+    "appearance_count": 3,
+    "appearance_chapters": [
+      124,
+      148,
+      149
+    ]
+  },
+  {
+    "name": "方翠华",
+    "brief_role": "老街裁缝铺老板娘，五十三岁，二十年前借给妹妹十二万未还，第一个带着普通人的'边界困惑'上门的人",
+    "first_seen_chapter": 127,
+    "last_seen_chapter": 127,
+    "appearance_count": 1,
+    "appearance_chapters": [
+      127
+    ]
+  },
+  {
+    "name": "周惠敏",
+    "brief_role": "四十一岁小学四年级语文老师，新规则第一个主动解释对象——无因果感知、无债务标记的纯粹普通人",
+    "first_seen_chapter": 150,
+    "last_seen_chapter": 150,
+    "appearance_count": 1,
+    "appearance_chapters": [
+      150
+    ]
+  }
+]
